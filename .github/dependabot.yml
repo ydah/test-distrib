@@ -16,8 +16,9 @@ updates:
       - "WIP"
     reviewers:
       - "toptal/devx"
-    insecure-external-code-execution: allow
     open-pull-requests-limit: 2
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: bundler
     directory: "/rspec-distrib"
@@ -34,8 +35,9 @@ updates:
       - "WIP"
     reviewers:
       - "toptal/devx"
-    insecure-external-code-execution: allow
     open-pull-requests-limit: 2
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: bundler
     directory: "/features-parser"
@@ -52,8 +54,9 @@ updates:
       - "WIP"
     reviewers:
       - "toptal/devx"
-    insecure-external-code-execution: allow
     open-pull-requests-limit: 2
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -71,3 +74,5 @@ updates:
     reviewers:
       - "toptal/devx"
     open-pull-requests-limit: 2
+    cooldown:
+      default-days: 7
